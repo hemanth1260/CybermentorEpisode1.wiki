@@ -32,3 +32,9 @@ https://www.amazon.com/Web-Applicatio...
           3. Finger printing ( which is kind of active scanning - Nmap, wappalyzer, whatweb,Builtwith, Netcat)
           4. Databreaches ( HaveIBeenPwned)
 
+**securityheaders.com is where we can find the low hanging fruit bugs and get to know the security level of the application.
+**We can add advanced scope like ( .*/.irobot/.com) in burp suite
+**weleakinfo.com ( used to get user name and passwords of users)
+**hunter.io ( get user name info and credentails)
+**Nikto ( it is vulnerability scanner which gives SSL info and headers information)
+**nmap (nmap -p80,443 -A -T4 ipaddress)
