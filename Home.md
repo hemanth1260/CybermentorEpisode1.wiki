@@ -25,6 +25,10 @@ https://www.amazon.com/Web-Applicatio...
 
 1. Reconnaissance 2 Scanning and Enumeration 3. Gaining access 4. Maintaining access 5. Covering tracks
 
-
-
+1. Recon ( Passive and active recon)
+   Passive Recon:
+          1. Target Validation (WHOIS , nslookup , dnsrecon)
+          2. Finding Sub domains ( nmap-active scanning, sublist3r, crt.sh, Google Fu, Dig, Bluto)
+          3. Finger printing ( which is kind of active scanning - Nmap, wappalyzer, whatweb,Builtwith, Netcat)
+          4. Databreaches ( HaveIBeenPwned)
 
